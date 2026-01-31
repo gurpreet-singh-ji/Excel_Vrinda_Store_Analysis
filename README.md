@@ -1,4 +1,4 @@
-🏪 Store Sales Analysis Project (Excel Only)
+🏪 Store Sales Analysis Project
 
 📌 Project Objective
 Analyze store sales data using Microsoft Excel to understand:
